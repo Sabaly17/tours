@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="container mt-5">
+    <h2 class="text-center mb-4">Informations de Contact</h2>
+
+    <div class="text-center">
+        <p><strong>📍 Localisation :</strong> Sénégal - Mbour</p>
+        <p><strong>📞 Téléphone :</strong> +221 77 650 70 36 / +221 76 545 17 03</p>
+        <p><strong>📧 Email :</strong> sabalytourisme@gmail.com</p>
+
+        <a href="https://wa.me/221776507036"  style="
+           background: linear-gradient(45deg, #28a745, #198754);
+           color: white;
+           border-radius: 12px;
+           border: none;
+           font-weight: bold;
+           padding: 12px 30px;
+           font-size: 1.25rem;
+           text-decoration: none;
+           box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+           transition: transform 0.2s, box-shadow 0.2s;
+       "
+       onmouseover="this.style.transform='scale(1.05)'; this.style.boxShadow='0 8px 20px rgba(0,0,0,0.4)';"
+       onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 10px rgba(0,0,0,0.2)';"> 
+            💬 Contacter par WhatsApp
+        </a>
+    </div>
+</div>
+
+{% endblock %}

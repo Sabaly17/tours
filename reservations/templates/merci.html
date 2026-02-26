@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="card" style="text-align:center;">
+    <h2>🎉 Merci pour votre réservation !</h2>
+    <p>Nous vous contacterons très bientôt pour confirmer votre excursion.</p>
+
+    <a href="{% url 'accueil' %}">
+        <button>Retour à l'accueil</button>
+    </a>
+</div>
+
+{% endblock %}

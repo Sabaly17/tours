@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Sabaly Tours</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f4f7fa;
+        }
+
+        header {
+            background: linear-gradient(90deg, #000000, #1d73a9ea);
+            padding: 20px;
+            color: white;
+            text-align: center;
+        }
+
+        nav {
+            text-align: center;
+            padding: 15px;
+            
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            color: #ffffff;
+        }
+
+        nav a:hover {
+            color: #ffdd00;
+        }
+
+        .container {
+            width: 85%;
+            margin: auto;
+            padding: 40px 0;
+        }
+
+      .card {
+    background: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+      .card img {
+    width: 100%;           
+    max-height: 350px;     
+    object-fit: cover;     
+    margin-bottom: 15px;
+    border-radius: 8px;    
+}
+        
+
+        button {
+            background: #279d3f;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #3fcf1e;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #232121;
+            color: white;
+            margin-top: 50px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        .hero {
+    background: linear-gradient(90deg, #000000, #1d73a9ea);
+    padding: 60px 20px;
+    color: white;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+    animation: fadeDown 1s ease forwards;
+}
+
+.hero-text {
+    font-size: 20px;
+    opacity: 0;
+    animation: fadeUp 1.5s ease forwards;
+    animation-delay: 0.5s;
+}
+
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+    </style>
+</head>
+<body>
+
+<header class="hero">
+    <h1>Sabaly Tours</h1>
+    <p class="hero-text">Découvrez le Sénégal autrement</p>
+    <nav>
+    <a href="{% url 'accueil' %}">Accueil</a>
+    <a href="{% url 'apropos' %}">À propos</a>
+    <a href="{% url 'services' %}">Services</a>
+    <a href="{% url 'reservation' %}">Réserver</a>
+    <a href="{% url 'contact' %}">Contact</a>
+</nav>
+</header>
+
+<div class="container mt-5">
+    {% block content %}
+    {% endblock %}
+</div>
+
+
+
+<footer>
+    © 2026 Sabaly Tours - Mbour, Sénégal -
+    Réalisé par A17S
+</footer>
+
+</body>
+</html>

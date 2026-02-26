@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Réserver une excursion</h2>
+
+<div class="card">
+    <form method="post">
+        {% csrf_token %}
+        
+        {{ form.as_p }}
+        <button type="submit">Confirmer la réservation</button>
+    </form>
+</div>
+
+{% endblock %}

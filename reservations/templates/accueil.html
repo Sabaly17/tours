@@ -1,0 +1,61 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+<!-- Bloc À propos avec texte centré et responsive -->
+<div style="
+    position: relative;
+    width: 100%;
+    min-height: 400px; /* hauteur minimale */
+    background-image: url('{% static 'images/1754872050UIMG.jpg' %}');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+">
+
+    <!-- Texte centré sur l'image -->
+    <div style="
+        max-width: 500px;
+        background-color: rgba(0,0,0,0.5);
+        padding: 20px;
+        border-radius: 10px;
+        text-align: center;
+        color: white;
+    ">
+        <p class="display-4 fw-bold" style="margin:0; text-shadow: 2px 2px 4px rgba(0,0,0,0.7);">
+            Bienvenue chez Sabaly Tours ! Nous sommes une agence locale dirigée par un guide expérimenté parlant français, wolof et peul. 
+        </p>
+        
+    </div>
+</div>
+    
+
+<!-- Bouton centré -->
+<div style="
+    display: flex;
+    justify-content: center; /* centre horizontalement */
+    margin-top: 20px;">
+    <a href="{% url 'services' %}" 
+       style="
+           background: linear-gradient(45deg, #28a745, #198754);
+           color: white;
+           border-radius: 12px;
+           border: none;
+           font-weight: bold;
+           padding: 12px 30px;
+           font-size: 1.25rem;
+           text-decoration: none;
+           box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+           transition: transform 0.2s, box-shadow 0.2s;
+       "
+       onmouseover="this.style.transform='scale(1.05)'; this.style.boxShadow='0 8px 20px rgba(0,0,0,0.4)';"
+       onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 10px rgba(0,0,0,0.2)';">
+        Voir nos services
+    </a>
+</div>
+
+{% endblock %}

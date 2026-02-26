@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+
+     <h1>À propos de nous</h1>
+    <div class="d-flex justify-content-center">
+    <img src="{% static 'images/gorée.jpeg' %}" 
+         class="img-fluid" 
+         style="height:400px; object-fit:cover; max-width:600px;">
+         <h2 class="text-center mt-4">Moustapha Sabaly</h2>
+</div>
+    <div class="position-absolute top-50 start-50 translate-middle">
+        <p>Monsieur Moustapha Sabaly est un guide touristique expérimenté 
+        parlant français, wolof et peul. Nous proposons des excursions authentiques 
+        au Sénégal : Saly, Bandia, Île de Gorée, Lac Rose et plus encore.
+        Notre passion est de faire découvrir les trésors du Sénégal à nos clients, 
+        en offrant des expériences personnalisées et mémorables. 
+        Rejoignez-nous pour une aventure inoubliable au cœur de la culture sénégalaise !</p>
+        </p>
+        
+    </div>
+</div>
+
+<div class="container mt-5">
+</div>
+
+
+{% endblock %}

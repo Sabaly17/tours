@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2 class="mb-4 text-center">Nos services 🌍</h2>
+
+<div class="row row-cols-1 row-cols-sm-2 row-cols-md-4 g-3">
+    {% for excursion in excursions %}
+    <div class="col">
+        <div class="card h-100 shadow-sm">
+            {% if excursion.image %}
+            <img src="{{ excursion.image.url }}" class="card-img-top" alt="{{ excursion.nom }}" style="height:150px; object-fit:cover;">
+            {% endif %}
+            <div class="card-body d-flex flex-column">
+                <h5 class="card-title">{{ excursion.nom }}</h5>
+                <p class="card-text">{{ excursion.description|truncatewords:200 }}</p>
+                <strong class="mb-3">{{ excursion.prix }} FCFA</strong>
+            </div>
+       <div style="display:flex; justify-content:center; margin-top: 20px;">
+    <a href="{% url 'reservation' %}" 
+       style="
+           background-color: #41b255; /* bleu clair */
+           color: white;               /* texte blanc */
+           border-radius: 8px;         /* coins arrondis */
+           border: none;
+           font-weight: bold;
+           padding: 6px 18px;
+           font-size: 1rem;
+           text-decoration: none;
+           transition: transform 0.2s, box-shadow 0.2s;
+       "
+       onmouseover="this.style.transform='scale(1.05)'; this.style.boxShadow='0 4px 10px rgba(0,0,0,0.3)';"
+       onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='none';">
+        Réserver
+    </a>
+</div>
+        </div>
+    </div>
+    {% empty %}
+    <p class="text-center">Aucune excursion disponible pour le moment.</p>
+    {% endfor %}
+</div>
+{% endblock %}
